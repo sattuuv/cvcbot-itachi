@@ -1,0 +1,7 @@
+discord.py
+firebase-admin
+python-dotenv
+Flask
+google-api-python-client
+apify-client
+openpyxl

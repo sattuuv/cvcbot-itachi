@@ -1,0 +1,51 @@
+
+# Clipping Bot Commands
+
+## User Commands
+
+### Account Setup
+- `/register` — Register yourself with the bot to participate in campaigns.
+- `/add-account <platform> <handle>` — Link a social media account to your profile.
+- `/account-info` — Display information about your account and connected social media platforms.
+- `/add-payout-method <wallet_address>` — Add your Solana wallet address for USDT payouts.
+
+### Content Management
+- `/upload <links>` — Upload one or more social media post links for tracking (max 10, comma-separated, no spaces).
+
+### Analytics
+- `/account-stats` — Display your campaign statistics.
+- `/leaderboard` — Display the campaign leaderboard.
+- `/campaign-stats` — Display statistics for a campaign.
+
+## Admin Commands
+
+### Video Removal
+- React with `❌` on the video in the admin-logs channel to remove it.
+
+### Campaign Management
+- `/setup-campaign <campaign_name> <platforms> <rpm> <approval> <budget> <min_views>` — Set up campaign settings for this server.
+- `/end-campaign` — End an active campaign.
+- `/send-payout-messages` — Send payout messages to all users in a campaign.
+- `/admin-campaign-stats` — Generate detailed statistics for a campaign.
+
+### Server Configuration
+- `/setup-channels <campaign_stats> <admin_logs> <public_logs>` — Configure channel IDs for different bot functionalities.
+
+### User Management
+- `/admin-approve` — Approve social accounts for users in a campaign.
+
+## Notes
+- Supported platforms: YouTube, TikTok, Instagram, X (Twitter)
+- All command responses are ephemeral (only visible to you)
+- Admin approval required for user registration
+- Daily campaign statistics are automatically posted
+
+## Environment Variables
+
+- `DISCORD_TOKEN`: The token for your Discord bot.
+- `RAPID_API_KEY`: Your API key for RapidAPI.
+- `APIFY_API_KEY`: Your API key for Apify.
+- `YOUTUBE_API_KEY`: Your API key for the YouTube Data API.
+- `GUILD_IDS`: A comma-separated list of Discord server IDs for command syncing.
+- `FIREBASE_KEY_PATH`: The path to your Firebase Admin SDK private key file.
+- `ADMIN_USER_IDS`: A comma-separated list of Discord user IDs for bot admins.
